@@ -22,22 +22,9 @@ logging.critical("This is a critical message.")
 
 # --------------------------------------------------------------------------------
 
-# from src.pipline.training_pipeline import TrainPipeline
+from src.pipeline.training_pipeline import TrainPipeline
 
-# pipline = TrainPipeline()
-# pipline.run_pipeline()
+pipeline = TrainPipeline()
+pipeline.run_pipeline()
 
 
-from src.components.email_classifier import EmailClassifier
-
-if __name__ == "__main__":
-    # Create an instance of the EmailClassifier class for the email you want to test
-    email_classifier = EmailClassifier("zeeshantv1994@gmail.com")
-
-    # Run the classification method and print the result
-    category = email_classifier.classify_email()
-
-    if category:
-        print(f"Email classified as: {category}")
-    else:
-        print("No category assigned.")
